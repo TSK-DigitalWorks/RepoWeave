@@ -52,6 +52,3 @@ RepoWeave solves this in one click.
 
 Current version: `v1.0.0-beta`
 
-by **Karthik T S**  
-**TSK DigitalWorks**
-
